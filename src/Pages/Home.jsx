@@ -1,90 +1,56 @@
-<<<<<<< HEAD
-=======
+import SectionHeading from "../components/SectionHeading";
 
->>>>>>> origin/main
-import { Link } from "react-router-dom";
-
-function Home() {
+function Contact() {
   return (
-<<<<<<< HEAD
-    <section className="home">
+    <section className="page">
+      <SectionHeading
+        title="Contact Me"
+        subtitle="Feel free to connect with me."
+      />
 
-      <div className="home-content">
-
-        <h3>Hello, I'm</h3>
-
-        <h1>Kinjal Yadav</h1>
-
-        <h2>Web Development Enthusiast</h2>
+      <div className="contact-box">
+        <h2>Let's Connect!</h2>
 
         <p>
-          A motivated and hardworking fresher
-          with basic knowledge of programming
-          and web development. Eager to learn
-          new skills and grow in a professional
-          environment.
+          I am open to learning opportunities
+          and professional connections.
         </p>
-
-        <div className="home-buttons">
-
-          <Link to="/projects" className="btn">
-            View My Projects
-          </Link>
-
-          <Link to="/contact" className="btn btn-outline">
-            Contact Me
-          </Link>
-
-=======
-    <section className="hero">
-      <div className="hero-content">
-
-        <p className="welcome">
-          WELCOME TO MY PORTFOLIO
-        </p>
-
-        <h1>
-          Hi, I'm <span>Your Name</span>
-        </h1>
-
-        <h2>I'm a Web Developer</h2>
 
         <p>
-          I am a passionate student interested in
-          web development and modern technology.
-          I enjoy creating beautiful and responsive
-          websites.
+          <strong>Email:</strong>{" "}
+          <a href="mailto:your-email@example.com">
+            your-email@example.com
+          </a>
         </p>
 
-        <div className="hero-buttons">
-          <Link to="/projects" className="btn">
-            View My Work
-          </Link>
+        <p>
+          <strong>Location:</strong> Mumbai, India
+        </p>
 
-          <Link to="/contact" className="btn outline">
-            Contact Me
-          </Link>
->>>>>>> origin/main
-        </div>
+        <p>
+          <strong>GitHub:</strong>{" "}
+          <a
+            href="https://github.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Visit GitHub
+          </a>
+        </p>
 
+        <p>
+          <strong>LinkedIn:</strong>{" "}
+          <a
+            href="https://www.linkedin.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Visit LinkedIn
+          </a>
+        </p>
       </div>
-
-<<<<<<< HEAD
-      <div className="profile-circle">
-        <div className="profile-letter">K</div>
-      </div>
-
-=======
-      <div className="profile">
-        <img src="/profile.jpg" alt="My Profile" />
-      </div>
->>>>>>> origin/main
     </section>
   );
 }
 
-<<<<<<< HEAD
-export default Home;
-=======
-export default Home;
->>>>>>> origin/main
+export default Contact;

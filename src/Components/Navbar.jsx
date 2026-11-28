@@ -1,8 +1,14 @@
+<<<<<<< HEAD
 import { NavLink } from "react-router-dom";
+=======
+
+import { Link } from "react-router-dom";
+>>>>>>> origin/main
 
 function Navbar() {
   return (
     <nav className="navbar">
+<<<<<<< HEAD
 
       <h2 className="logo">
         Kinjal<span>.</span>
@@ -20,8 +26,22 @@ function Navbar() {
 
       </div>
 
+=======
+      <h2 className="logo">MyPortfolio.</h2>
+
+      <div className="nav-links">
+        <Link to="/">Home</Link>
+        <Link to="/about">About</Link>
+        <Link to="/projects">Projects</Link>
+        <Link to="/contact">Contact</Link>
+      </div>
+>>>>>>> origin/main
     </nav>
   );
 }
 
+<<<<<<< HEAD
 export default Navbar;
+=======
+export default Navbar;
+>>>>>>> origin/main
